@@ -1,0 +1,98 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in cold weather. Includes size assessment and light-insulation fabrics.",
+    "image": "https://i.ibb.co.com/nsbCkXwn/winter-coat-1.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm, nail trim, and winter-safe shampoo to protect skin from dryness and salt.",
+    "image": "https://i.ibb.co.com/WvzTJqSK/dog-clean-1.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Heated Bed Setup & Advice",
+    "providerName": "WarmWhiskers Care",
+    "providerEmail": "support@warmwhiskers.com",
+    "price": 18,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Personalized heated bed recommendations and setup guidance to ensure safe, constant warmth for senior or small pets during winter.",
+    "image": "https://i.ibb.co.com/mC7ZN3Rq/winter-bed-1.webp",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Nutrition Consultation",
+    "providerName": "NutriPaws Vet",
+    "providerEmail": "vet@nutripaws.com",
+    "price": 40,
+    "rating": 4.85,
+    "slotsAvailable": 5,
+    "description": "Veterinarian-led nutrition plan to maintain healthy weight and coat during colder months. Includes supplement suggestions for immune support.",
+    "image": "https://i.ibb.co.com/BHnmB0Z7/feeding-dog-1.webp",
+    "category": "Nutrition"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Indoor Exercise & Play Session",
+    "providerName": "ActiveTails",
+    "providerEmail": "bookings@activetails.com",
+    "price": 22,
+    "rating": 4.6,
+    "slotsAvailable": 8,
+    "description": "Guided indoor play sessions and light exercise routines to keep pets active when outdoor time is limited by cold weather.",
+    "image": "https://images.unsplash.com/photo-1507149833265-60c372daea22?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5e6f7a8b9c0d",
+    "category": "Activity"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Hypoallergenic Winter Coat Options",
+    "providerName": "FurFriendly Apparel",
+    "providerEmail": "orders@furfriendly.com",
+    "price": 35,
+    "rating": 4.75,
+    "slotsAvailable": 2,
+    "description": "Hypoallergenic and breathable winter coats for sensitive-skin pets. Custom fittings available for different breeds and sizes.",
+    "image": "https://images.unsplash.com/photo-1525253086316-d0c936c814f8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f7a8b9c0d1e",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 7,
+    "serviceName": "Cold-Weather First Aid & Safety Workshop",
+    "providerName": "Pawsafe Clinic",
+    "providerEmail": "clinic@pawsafe.com",
+    "price": 15,
+    "rating": 4.9,
+    "slotsAvailable": 10,
+    "description": "Short workshop teaching owners first aid basics for cold exposure, frostbite signs, safe de-icing chemicals, and emergency care tips.",
+    "image": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7a8b9c0d1e2f",
+    "category": "Education"
+  },
+  {
+    "serviceId": 8,
+    "serviceName": "Senior Pet Winter Care Package",
+    "providerName": "GentlePaws Seniors",
+    "providerEmail": "care@gentlepaws.com",
+    "price": 50,
+    "rating": 4.95,
+    "slotsAvailable": 3,
+    "description": "Comprehensive package for senior pets: joint supplements, warm bedding setup, gentle grooming, and home-visit check-ins during cold snaps.",
+    "image": "https://images.unsplash.com/photo-1508672019048-805c876b67e2?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8b9c0d1e2f3g",
+    "category": "Care Package"
+  }
+]
