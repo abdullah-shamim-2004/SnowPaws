@@ -1,5 +1,5 @@
 import React from "react";
-import Home from "../Pages/Home";
+import Home from "../Pages/Home/Home";
 import NavBar from "../Components/NavBar";
 import { Outlet } from "react-router";
 import Footer from "../Components/Footer";
