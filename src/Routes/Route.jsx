@@ -3,6 +3,11 @@ import HomeLayout from "../Layouts/HomeLayout";
 import { Children } from "react";
 import Home from "../Pages/Home/Home";
 import ServiceList from "../Pages/Service/ServiceList";
+import ServiceDetails from "../Pages/Service/ServiceDetails";
+import AuthLayout from "../Layouts/AuthLayout";
+import Login from "../Pages/Auth/Login";
+import Register from "../Pages/Auth/Register";
+import PrivateRouter from "./PrivateRouter";
 
 const router = createBrowserRouter([
   {
@@ -16,6 +21,28 @@ const router = createBrowserRouter([
       {
         path: "/service",
         element: <ServiceList></ServiceList>,
+      },
+      {
+        path: "/service/:id",
+        element: (
+          <PrivateRouter>
+            <ServiceDetails></ServiceDetails>
+          </PrivateRouter>
+        ),
+      },
+    ],
+  },
+  {
+    path: "/auth",
+    element: <AuthLayout></AuthLayout>,
+    children: [
+      {
+        path: "/auth/login",
+        element: <Login></Login>,
+      },
+      {
+        path: "/auth/register",
+        element: <Register></Register>,
       },
     ],
   },

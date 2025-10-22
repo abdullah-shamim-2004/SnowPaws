@@ -57,7 +57,9 @@ const NavBar = () => {
         <div>
           <Link className="btn">My Profile</Link>
         </div>
-        <Link className="btn">Login</Link>
+        <Link to="/auth/login" className="btn">
+          Login
+        </Link>
       </div>
     </div>
   );
