@@ -1,23 +1,48 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import AuthContext from "../../Context/AuthContext";
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 
 const Register = () => {
-  const { createUser, setUser } = use(AuthContext);
+  const { createUser, setUser, updateUser } = use(AuthContext);
+  const [error, setError] = useState("");
+  const Navigate = useNavigate();
 
   const handleRegister = (event) => {
     event.preventDefault();
     const form = event.target;
-    const name = form.name.value;
-    const photo = form.photo.value;
+    const displayName = form.name.value;
+    const photoURL = form.photo.value;
     const email = form.email.value;
     const password = form.password.value;
-    console.log(name, photo, email, password);
+    // Password validation regex
+    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{6,}$/;
+
+    if (!passwordRegex.test(password)) {
+      setError(
+        "Password must contain at least 1 uppercase, 1 lowercase, 1 number, and be at least 6 characters long."
+      );
+      return;
+    }
+
+    // 🔹 If valid password, clear error
+    setError("");
+
     // With createUser, user will register
     createUser(email, password)
       .then((result) => {
         const user = result.user;
-        setUser(user);
+        updateUser({
+          displayName,
+          photoURL,
+        })
+          .then(() => {
+            setUser({ ...user, displayName, photoURL });
+            Navigate("/");
+          })
+          .catch((error) => {
+            console.log(error);
+            setUser(user);
+          });
       })
       .catch((err) => {
         console.log(err);
@@ -65,6 +90,7 @@ const Register = () => {
               className="input"
               placeholder="Password"
             />
+            <p className="text-xs text-red-500">{error}</p>
             <div className="flex items-center gap-1.5 my-1.5">
               <input type="checkbox" className="checkbox" />
               <p className="text-md">

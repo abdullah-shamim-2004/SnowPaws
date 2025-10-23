@@ -1,8 +1,11 @@
-import React from "react";
+import React, { use } from "react";
 import { useParams } from "react-router";
 import useService from "../../Hooks/useService";
+import AuthContext from "../../Context/AuthContext";
+import { toast, ToastContainer } from "react-toastify";
 
 const ServiceDetails = () => {
+  const { user } = use(AuthContext);
   const { services } = useService();
   const { id } = useParams();
   //   console.log(id);
@@ -22,10 +25,15 @@ const ServiceDetails = () => {
     rating,
     price,
   } = findService || {};
+  const handleBook = (e) => {
+    e.preventDefault();
+    toast.success("Service booked successfully!");
+    e.target.reset();
+  };
 
   return (
-    
     <div className="max-w-4xl mx-auto my-12">
+      <ToastContainer />
       <div className="card card-side bg-base-100 shadow-lg border border-gray-100">
         <figure className="w-1/2">
           <img
@@ -62,7 +70,7 @@ const ServiceDetails = () => {
           </p>
 
           {/* Booking Form */}
-          {/* <form onSubmit={handleBook} className="mt-4 space-y-2">
+          <form onSubmit={handleBook} className="mt-4 space-y-2">
             <input
               type="text"
               name="name"
@@ -82,7 +90,7 @@ const ServiceDetails = () => {
             <div className="card-actions justify-end">
               <button className="btn btn-primary btn-sm">Book Now</button>
             </div>
-          </form> */}
+          </form>
         </div>
       </div>
     </div>

@@ -1,7 +1,43 @@
-import React from "react";
-import { Link } from "react-router";
+import React, { use } from "react";
+import { Link, useLocation, useNavigate } from "react-router";
+import AuthContext from "../../Context/AuthContext";
 
 const Login = () => {
+  const { UserSignIn, googleSignIn } = use(AuthContext);
+  const location = useLocation();
+  const Navigate = useNavigate();
+
+  //component for handle login
+  const handleLogIn = (event) => {
+    event.preventDefault();
+    const email = event.target.email.value;
+    const password = event.target.password.value;
+    UserSignIn(email, password)
+      .then(() => {
+        // Signed in
+        // const user = result.user;
+        Navigate(`${location.state ? location.state : "/"}`);
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        const errorMessage = error.message;
+        console.log(errorCode, errorMessage);
+      });
+  };
+  const handleSignInWithGoogle = () => {
+    googleSignIn()
+      .then(() => {
+        // Signed in
+        // const user = result.user;
+        Navigate(`${location.state ? location.state : "/"}`);
+      })
+      .catch((error) => {
+        const errorCode = error.code;
+        const errorMessage = error.message;
+        console.log(errorCode, errorMessage);
+      });
+  };
+
   return (
     <div className="flex justify-center items-center min-h-screen">
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
@@ -9,7 +45,7 @@ const Login = () => {
           <h2 className="text-2xl font-semibold text-center py-4">
             Login your account
           </h2>
-          <form className="fieldset">
+          <form onSubmit={handleLogIn} className="fieldset">
             {/* Email */}
             <label className="label">Email</label>
             <input
@@ -38,7 +74,10 @@ const Login = () => {
             <div className="divider">OR</div>
 
             {/* Google */}
-            <button className="btn bg-white text-black border-[#e5e5e5]">
+            <button
+              onClick={handleSignInWithGoogle}
+              className="btn bg-white text-black border-[#e5e5e5]"
+            >
               <svg
                 aria-label="Google logo"
                 width="16"
