@@ -73,11 +73,11 @@ const NavBar = () => {
           <li>
             <NavLink to="/team">Our Team</NavLink>
           </li>
-          {user && (
+          {/* {user && (
             <li>
               <NavLink to="/profile">My Profile</NavLink>
             </li>
-          )}
+          )} */}
         </ul>
       </div>
 
@@ -85,21 +85,25 @@ const NavBar = () => {
       <div className="navbar-end flex items-center gap-3">
         {user ? (
           <>
-            {/* Avatar with hover name */}
-            <div
-              className="tooltip tooltip-bottom"
-              data-tip={user.displayName || "Anonymous User"}
-            >
-              {user.photoURL ? (
-                <img
-                  src={user.photoURL}
-                  alt={user.displayName || "User"}
-                  className="w-10 h-10 rounded-full border cursor-pointer"
-                />
-              ) : (
-                <FaUserCircle className="text-3xl text-gray-600 cursor-pointer" />
-              )}
-            </div>
+            <NavLink to="/profile">
+              <div className="flex flex-col items-center ">
+                <div
+                  className="tooltip tooltip-bottom"
+                  data-tip={user.displayName || "No User"}
+                >
+                  {user.photoURL ? (
+                    <img
+                      src={user.photoURL}
+                      alt={user.displayName || "User"}
+                      className="w-10 h-10 rounded-full border cursor-pointer"
+                    />
+                  ) : (
+                    <FaUserCircle className="text-3xl text-gray-600 cursor-pointer" />
+                  )}
+                </div>
+                <p className="text-xs font-semibold">My Profile</p>
+              </div>
+            </NavLink>
 
             <button onClick={handleSignOut} className="btn btn-outline btn-sm">
               Logout

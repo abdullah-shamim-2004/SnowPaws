@@ -24,7 +24,7 @@ const Register = () => {
       return;
     }
 
-    // 🔹 If valid password, clear error
+    //If valid password, clear error
     setError("");
 
     // With createUser, user will register
