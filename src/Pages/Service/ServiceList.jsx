@@ -29,9 +29,9 @@ const Apps = () => {
     <div>
       <div className="flex flex-col items-center my-5">
         <h1 className="text-2xl lg:text-5xl font-bold mb-1.5">
-          Our All Service
+          Our All Winter Care Service
         </h1>
-        <p className="text-gray-700 ">Explore All Services</p>
+        <p className="text-gray-700 ">Explore All Winter Care Services</p>
       </div>
 
       <div className="my-3.5 flex justify-between items-center">
@@ -72,8 +72,8 @@ const Apps = () => {
           <h2 className="text-4xl font-bold text-gray-600 mb-3">
             No App Found
           </h2>
-          <Link to="/service" className="btn ">
-            Go Service
+          <Link to="/" className="btn ">
+            Go Home
           </Link>
         </div>
       ) : (

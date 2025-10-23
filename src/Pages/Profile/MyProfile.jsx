@@ -60,30 +60,38 @@ const MyProfile = () => {
           </div>
         </div>
         {showModal && (
-          <dialog open className="modal modal-bottom sm:modal-middle">
-            <div className="modal-box">
+          <dialog
+            open
+            className="modal modal-botto items-center text-center sm:modal-middle"
+          >
+            <div className="modal-box items-center text-center">
               <h3 className="font-bold text-lg mb-4 text-center text-primary">
                 Update Profile
               </h3>
 
-              <form onSubmit={handleUpdateProfile} className="fieldset">
-                {/* Name */}
-                <label className="label">Name</label>
-                <input
-                  name="name"
-                  type="text"
-                  className="input"
-                  placeholder="Enter Your Name"
-                />
-                {/* photo url */}
-                <label className="label">Photo URL</label>
-                <input
-                  name="photo"
-                  type="name"
-                  className="input"
-                  placeholder="photo url"
-                />
-                <div className="modal-action">
+              <form
+                onSubmit={handleUpdateProfile}
+                className="fieldset text-center items-center"
+              >
+                <div className="card-body">
+                  {/* Name */}
+                  <label className="label ">Name</label>
+                  <input
+                    name="name"
+                    type="text"
+                    className="input w-full"
+                    placeholder="Enter Your Name"
+                  />
+                  {/* photo url */}
+                  <label className="label">Photo URL</label>
+                  <input
+                    name="photo"
+                    type="name"
+                    className="input w-full"
+                    placeholder="photo url"
+                  />
+                </div>
+                <div className="modal-action flex justify-center items-center">
                   <button type="submit" className="btn btn-primary">
                     Save Changes
                   </button>
@@ -96,45 +104,6 @@ const MyProfile = () => {
                   </button>
                 </div>
               </form>
-
-              {/* <form onSubmit={handleUpdateProfile} className="space-y-4">
-                <div className="form-control">
-                  <label className="label">
-                    <span className="label-text">Name</span>
-                  </label>
-                  <input
-                    type="text"
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    className="input input-bordered w-full"
-                    required
-                  />
-                </div>
-                <div className="form-control">
-                  <label className="label">
-                    <span className="label-text">Photo URL</span>
-                  </label>
-                  <input
-                    type="text"
-                    value={photo}
-                    onChange={(e) => setPhoto(e.target.value)}
-                    className="input input-bordered w-full"
-                    required
-                  />
-                </div>
-                <div className="modal-action">
-                  <button type="submit" className="btn btn-primary">
-                    Save Changes
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setShowModal(false)}
-                    className="btn"
-                  >
-                    Cancel
-                  </button>
-                </div>
-              </form> */}
             </div>
           </dialog>
         )}

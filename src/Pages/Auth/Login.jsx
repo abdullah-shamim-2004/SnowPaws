@@ -1,9 +1,12 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
 import AuthContext from "../../Context/AuthContext";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
+import { toast, ToastContainer } from "react-toastify";
 
 const Login = () => {
   const { UserSignIn, googleSignIn } = use(AuthContext);
+  const [ShowPassword, setShowPassword] = useState(false);
   const location = useLocation();
   const Navigate = useNavigate();
 
@@ -22,6 +25,7 @@ const Login = () => {
         const errorCode = error.code;
         const errorMessage = error.message;
         console.log(errorCode, errorMessage);
+        toast.error(errorMessage);
       });
   };
   const handleSignInWithGoogle = () => {
@@ -40,12 +44,13 @@ const Login = () => {
 
   return (
     <div className="flex justify-center items-center min-h-screen">
+      <ToastContainer></ToastContainer>
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
         <div className="card-body">
           <h2 className="text-2xl font-semibold text-center py-4">
             Login your account
           </h2>
-          <form onSubmit={handleLogIn} className="fieldset">
+          <form onSubmit={handleLogIn} className="fieldset relative">
             {/* Email */}
             <label className="label">Email</label>
             <input
@@ -59,11 +64,17 @@ const Login = () => {
             <label className="label">Password</label>
             <input
               name="password"
-              type="password"
+              type={ShowPassword ? "text" : "password"}
               className="input"
               placeholder="Password"
               required
             />
+            <div
+              className="absolute right-7 top-[32%] translate-y-[-25%] cursor-pointer text-gray-500"
+              onClick={() => setShowPassword(!ShowPassword)}
+            >
+              {ShowPassword ? <FaEye /> : <FaEyeSlash />}
+            </div>
             <div>
               <a className="link link-hover">Forgot password?</a>
             </div>

@@ -11,13 +11,15 @@ const Home = () => {
 
   return (
     <div>
-      {/* Banner */}
       <Banner></Banner>
-      {/* Feauture Service */}
       <div className="">
-        <div className="text-center">
-          <h1 className="text-5xl font-bold mb-1.5">Populat Services</h1>
-          <p className="text-gray-700">Explore All Services in service page.</p>
+        <div className="text-center my-3">
+          <h1 className="text-5xl font-bold mb-1.5">
+            Popular Winter Care Services
+          </h1>
+          <p className="text-gray-700">
+            Explore All Winter Care Services in service page.
+          </p>
         </div>
         <div>
           {loading ? (

@@ -1,10 +1,12 @@
 import React, { use, useState } from "react";
 import AuthContext from "../../Context/AuthContext";
 import { Link, useNavigate } from "react-router";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 
 const Register = () => {
   const { createUser, setUser, updateUser } = use(AuthContext);
   const [error, setError] = useState("");
+  const [ShowPassword, setShowPassword] = useState(false);
   const Navigate = useNavigate();
 
   const handleRegister = (event) => {
@@ -51,11 +53,11 @@ const Register = () => {
   return (
     <div className="flex justify-center items-center min-h-screen">
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
-        <div className="card-body">
+        <div className="card-body ">
           <h2 className="text-2xl font-semibold text-center py-4">
             Register your account
           </h2>
-          <form onSubmit={handleRegister} className="fieldset">
+          <form onSubmit={handleRegister} className="fieldset relative">
             {/* Name */}
             <label className="label">Name</label>
             <input
@@ -86,10 +88,16 @@ const Register = () => {
             <label className="label">Password</label>
             <input
               name="password"
-              type="password"
+              type={ShowPassword ? "text" : "password"}
               className="input"
               placeholder="Password"
             />
+            <div
+              className="absolute right-7 top-[60%] translate-y-[-25%] cursor-pointer text-gray-500"
+              onClick={() => setShowPassword(!ShowPassword)}
+            >
+              {ShowPassword ? <FaEye /> :<FaEyeSlash /> }
+            </div>
             <p className="text-xs text-red-500">{error}</p>
             <div className="flex items-center gap-1.5 my-1.5">
               <input type="checkbox" className="checkbox" />

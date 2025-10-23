@@ -45,6 +45,10 @@ const router = createBrowserRouter([
         path: "/auth/login",
         element: <Login></Login>,
       },
+      {
+        path: "/auth/register",
+        element: <Register></Register>
+      },
     ],
   },
 ]);
