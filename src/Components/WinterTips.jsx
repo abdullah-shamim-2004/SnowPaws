@@ -29,7 +29,7 @@ const WinterTips = () => {
           Winter Care Tips for Pets
         </h2>
         <p className="text-gray-500 mt-2">
-          Simple ways to keep your furry friends safe and cozy this winter ❄️
+          Simple ways to keep your furry friends safe and cozy this winter
         </p>
       </div>
 

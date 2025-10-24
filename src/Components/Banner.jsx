@@ -46,31 +46,28 @@ const Banner = () => {
       >
         {slides.map((slide) => (
           <SwiperSlide key={slide.id}>
-            <div className="relative  h-[80vh] w-full flex flex-col md:flex-row">
-              <div
-                className="md:w-1/2 w-full h-64 md:h-full bg-center bg-cover"
-                style={{
-                  backgroundImage: `url(${slide.img})`,
-                }}
-                aria-hidden="true"
-              />
-              <div className="  md:w-1/2 w-full flex items-center justify-center bg-gradient-to-r from-white/50 to-black/50 p-8">
-                <div className="text-center md:text-left max-w-xl text-white">
-                  <h1 className="text-2xl md:text-4xl font-bold leading-tight">
-                    {slide.text}
-                  </h1>
-                  <p className="mt-4 text-sm md:text-base text-gray-100">
-                    {slide.description}
-                  </p>
+            <div
+              className="relative h-[80vh] w-full bg-center bg-cover flex items-center justify-center"
+              style={{
+                backgroundImage: `url(${slide.img})`,
+              }}
+            >
+              <div className="absolute inset-0 bg-black/50"></div>
 
-                  <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
-                    <Link to="/service">
-                      <button className="btn btn-primary">View Services</button>
-                    </Link>
-                    <button className="btn btn-outline text-white">
-                      Contact Us
-                    </button>
-                  </div>
+              <div className="relative z-10 text-center text-white/90 max-w-2xl px-6">
+                <h1 className="text-3xl md:text-5xl font-bold mb-4">
+                  {slide.text}
+                </h1>
+                <p className="text-sm md:text-lg text-gray-200 mb-6">
+                  {slide.description}
+                </p>
+                <div className="flex flex-row gap-3 justify-center ">
+                  <Link to="/service">
+                    <button className="btn btn-primary">View Services</button>
+                  </Link>
+                  <button className="btn btn-outline text-white w-fit">
+                    Contact Us
+                  </button>
                 </div>
               </div>
             </div>

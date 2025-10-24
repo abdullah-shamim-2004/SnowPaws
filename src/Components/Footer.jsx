@@ -57,7 +57,7 @@ const Footer = () => {
       </div>
 
       <div className="border-t border-gray-300 mt-5 pt-2 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} SnowPaws. All rights reserved.
+        © 2025 SnowPaws. All rights reserved.
       </div>
     </footer>
   );

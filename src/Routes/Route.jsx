@@ -11,11 +11,13 @@ import PrivateRouter from "./PrivateRouter";
 import MyProfile from "../Pages/Profile/MyProfile";
 import AboutUs from "../Pages/About/AboutUs";
 import ForgotPassword from "../Pages/Auth/ForgotPassword";
+import ErrorPage from "../Pages/Error/ErrorPage";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <HomeLayout></HomeLayout>,
+    errorElement: <ErrorPage></ErrorPage>,
     children: [
       {
         index: true,

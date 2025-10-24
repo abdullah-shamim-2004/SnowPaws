@@ -8,11 +8,9 @@ const ServiceDetails = () => {
   const { user } = use(AuthContext);
   const { services } = useService();
   const { id } = useParams();
-  //   console.log(id);
   const findService = services.find(
     (service) => service.serviceId === Number(id)
   );
-  console.log(findService);
 
   const {
     image,

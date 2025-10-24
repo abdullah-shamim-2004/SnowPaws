@@ -3,6 +3,7 @@ import { Link, NavLink } from "react-router";
 // import { AuthContext } from "../Context/AuthContext";
 import { FaUserCircle } from "react-icons/fa";
 import AuthContext from "../Context/AuthContext";
+import { toast, ToastContainer } from "react-toastify";
 
 const NavBar = () => {
   const { user, UserSignOut } = use(AuthContext);
@@ -10,16 +11,16 @@ const NavBar = () => {
   const handleSignOut = () => {
     UserSignOut()
       .then(() => {
-        alert("You signed out successfully.");
+        toast("You signed out successfully.");
       })
       .catch((error) => {
-        console.error(error);
+        toast.error(error);
       });
   };
 
   return (
     <div className="navbar bg-base-100 shadow-sm px-4 md:px-10">
-      {/* Navbar Start */}
+      <ToastContainer></ToastContainer>
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -56,11 +57,10 @@ const NavBar = () => {
         </div>
 
         <Link to="/" className="btn btn-ghost normal-case text-xl font-bold">
-          ❄ SnowPaws
+          SnowPaws
         </Link>
       </div>
 
-      {/* Navbar Center */}
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
           <li>
@@ -75,7 +75,6 @@ const NavBar = () => {
         </ul>
       </div>
 
-      {/* Navbar End */}
       <div className="navbar-end flex items-center gap-3">
         {user ? (
           <>

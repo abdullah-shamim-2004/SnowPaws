@@ -5,16 +5,14 @@ const AboutUs = () => {
   return (
     <section className="bg-base-100 py-16 px-6 md:px-12 lg:px-24">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-        {/* Left Image */}
         <div>
           <img
             src="https://i.ibb.co.com/XPBBkZS/winter-pet-3.webp"
             alt="Pet Winter Care"
-            className="rounded-2xl shadow-lg"
+            className="rounded-xl shadow-lg"
           />
         </div>
 
-        {/* Right Content */}
         <div>
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4 flex items-center gap-2">
             <FaSnowflake /> About SnowPaws

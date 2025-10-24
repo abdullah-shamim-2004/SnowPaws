@@ -12,10 +12,10 @@ const Apps = () => {
   const [isSearching, setIsSearching] = useState(false);
   useEffect(() => {
     AOS.init({
-      duration: 1000, // animation duration in ms
-      offset: 100, // how far from bottom before animation triggers
-      easing: "ease-in-out", // optional smoothness
-      once: true, // animation only once
+      duration: 1000,
+      offset: 100,
+      easing: "ease-in-out",
+      once: true,
     });
   }, []);
 
