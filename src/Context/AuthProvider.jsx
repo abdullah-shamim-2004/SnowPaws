@@ -47,11 +47,17 @@ const AuthProvider = ({ children }) => {
     return updateProfile(auth.currentUser, updatedData);
   };
 
+  //forgate password
+  // const forgatePassword =()=>{
+
+  // }
+
   //Component for signOut user
   const UserSignOut = () => {
     setLoading(true);
     return signOut(auth);
   };
+
   const AuthInfo = {
     createUser,
     user,

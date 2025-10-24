@@ -50,9 +50,8 @@ const NavBar = () => {
               <NavLink to="/service">Services</NavLink>
             </li>
             <li>
-              <NavLink to="/team">Our Team</NavLink>
+              <NavLink to="/aboutus">About Us</NavLink>
             </li>
-            <li>{user && <NavLink to="/profile">My Profile</NavLink>}</li>
           </ul>
         </div>
 
@@ -71,13 +70,8 @@ const NavBar = () => {
             <NavLink to="/service">Services</NavLink>
           </li>
           <li>
-            <NavLink to="/team">Our Team</NavLink>
+            <NavLink to="/aboutus">About Us</NavLink>
           </li>
-          {/* {user && (
-            <li>
-              <NavLink to="/profile">My Profile</NavLink>
-            </li>
-          )} */}
         </ul>
       </div>
 

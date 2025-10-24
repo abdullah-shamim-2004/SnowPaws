@@ -1,13 +1,23 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Link } from "react-router";
 import useService from "../../Hooks/useService";
 import Loading from "../Loader/Loading";
 import ServiceCard from "../../Components/ServiceCard";
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 const Apps = () => {
   const [search, setSearch] = useState("");
   const { services, loading } = useService();
   const [isSearching, setIsSearching] = useState(false);
+  useEffect(() => {
+    AOS.init({
+      duration: 1000, // animation duration in ms
+      offset: 100, // how far from bottom before animation triggers
+      easing: "ease-in-out", // optional smoothness
+      once: true, // animation only once
+    });
+  }, []);
 
   const handleSearch = (e) => {
     const value = e.target.value;
@@ -26,9 +36,9 @@ const Apps = () => {
   const showLoader = loading || isSearching;
 
   return (
-    <div>
-      <div className="flex flex-col items-center my-5">
-        <h1 className="text-2xl lg:text-5xl font-bold mb-1.5">
+    <div className="min-h-[80vh]">
+      <div className="flex flex-col items-center my-8 ">
+        <h1 className="text-2xl text-primary lg:text-5xl font-bold mb-1.5">
           Our All Winter Care Service
         </h1>
         <p className="text-gray-700 ">Explore All Winter Care Services</p>
@@ -77,7 +87,10 @@ const Apps = () => {
           </Link>
         </div>
       ) : (
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 lg:gap-5">
+        <div
+          data-aos="fade-up"
+          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 lg:gap-5"
+        >
           {filter.map((service) => (
             <ServiceCard
               key={service.serviceId}

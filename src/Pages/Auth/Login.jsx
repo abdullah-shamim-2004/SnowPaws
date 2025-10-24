@@ -41,6 +41,7 @@ const Login = () => {
         console.log(errorCode, errorMessage);
       });
   };
+  const handleForgatePassword = () => {};
 
   return (
     <div className="flex justify-center items-center min-h-screen">
@@ -76,7 +77,13 @@ const Login = () => {
               {ShowPassword ? <FaEye /> : <FaEyeSlash />}
             </div>
             <div>
-              <a className="link link-hover">Forgot password?</a>
+              <button
+                type="button"
+                onClick={handleForgatePassword}
+                className="link link-hover cursor-pointer"
+              >
+                Forgot password?
+              </button>
             </div>
             <button type="submit" className="btn btn-neutral mt-4 ">
               Login

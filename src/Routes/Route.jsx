@@ -9,6 +9,7 @@ import Login from "../Pages/Auth/Login";
 import Register from "../Pages/Auth/Register";
 import PrivateRouter from "./PrivateRouter";
 import MyProfile from "../Pages/Profile/MyProfile";
+import AboutUs from "../Pages/About/AboutUs";
 
 const router = createBrowserRouter([
   {
@@ -35,6 +36,10 @@ const router = createBrowserRouter([
         path: "/profile",
         element: <MyProfile></MyProfile>,
       },
+      {
+        path: "/aboutus",
+        element: <AboutUs></AboutUs>,
+      },
     ],
   },
   {
@@ -47,7 +52,7 @@ const router = createBrowserRouter([
       },
       {
         path: "/auth/register",
-        element: <Register></Register>
+        element: <Register></Register>,
       },
     ],
   },
