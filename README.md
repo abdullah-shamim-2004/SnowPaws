@@ -1,16 +1,56 @@
-# React + Vite
+# SnowPaws – Pet Winter Care & Services Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SnowPaws is a modern pet care service web application built with **React, Firebase, and Tailwind CSS**.  
+It helps pet owners find reliable winter care packages, meet expert vets, and manage their pet's wellbeing easily.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live Demo
 
-## React Compiler
+🔗 [SnowPaws Live Website](https://snow-paws.netlify.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### General
+- Beautiful and responsive UI using **Tailwind CSS + DaisyUI**
+- Dynamic routing with **React Router**
+- Firebase authentication (Login, Signup, Logout, Password Reset)
+- Protected routes and context-based auth management
+
+### Services
+- View all pet care services
+- “View Details” button for each service
+- Rating, Price, and Category included
+
+### User Features
+- User login/signup with **Email & Password**
+- Show user profile picture and name in navbar
+- Logout and Forgot Password functionality
+- Profile card with Edit option (future-ready)
+
+### Forgot Password
+- Redirects to Gmail after sending a reset mail
+- Pre-fills email if entered on the login page
+
+### Home Page Sections
+- Hero/Banner with autoplay slider using **Swiper.js**
+- “Winter Care Tips for Pets” section (static)
+- “Meet Our Expert Vets” section (static with 3–4 vets)
+- Footer with quick links & contact info
+
+---
+
+## 🛠️ Technologies Used
+
+| Category | Tools / Libraries |
+|-----------|-------------------|
+| Frontend | React, React Router, Tailwind CSS, DaisyUI |
+| Authentication | Firebase Auth |
+| Notifications | React Toastify |
+| Slider | Swiper.js |
+| Deployment | Netlify / Firebase Hosting |
+
+
+

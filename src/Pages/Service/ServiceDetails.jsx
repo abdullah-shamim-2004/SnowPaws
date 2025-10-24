@@ -69,7 +69,6 @@ const ServiceDetails = () => {
             {slotsAvailable}
           </p>
 
-          {/* Booking Form */}
           <form onSubmit={handleBook} className="mt-4 space-y-2">
             <input
               type="text"

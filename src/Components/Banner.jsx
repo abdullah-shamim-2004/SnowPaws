@@ -46,7 +46,7 @@ const Banner = () => {
       >
         {slides.map((slide) => (
           <SwiperSlide key={slide.id}>
-            <div className="h-[80vh] w-full flex flex-col md:flex-row">
+            <div className="relative  h-[80vh] w-full flex flex-col md:flex-row">
               <div
                 className="md:w-1/2 w-full h-64 md:h-full bg-center bg-cover"
                 style={{
@@ -54,7 +54,7 @@ const Banner = () => {
                 }}
                 aria-hidden="true"
               />
-              <div className="md:w-1/2 w-full flex items-center justify-center bg-gradient-to-r from-white/50 to-black/50 p-8">
+              <div className="  md:w-1/2 w-full flex items-center justify-center bg-gradient-to-r from-white/50 to-black/50 p-8">
                 <div className="text-center md:text-left max-w-xl text-white">
                   <h1 className="text-2xl md:text-4xl font-bold leading-tight">
                     {slide.text}

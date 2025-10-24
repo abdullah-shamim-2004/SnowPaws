@@ -2,6 +2,7 @@ import {
   createUserWithEmailAndPassword,
   GoogleAuthProvider,
   onAuthStateChanged,
+  sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
@@ -15,7 +16,7 @@ const googleProvider = new GoogleAuthProvider();
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
-  console.log(user);
+  // console.log(user);
 
   //create user with id and password
   const createUser = (email, password) => {
@@ -47,11 +48,11 @@ const AuthProvider = ({ children }) => {
     return updateProfile(auth.currentUser, updatedData);
   };
 
-  //forgate password
-  // const forgatePassword =()=>{
-
-  // }
-
+  // forgate password
+  const forgotPassword = (email) => {
+    setLoading(true);
+    return sendPasswordResetEmail(auth, email);
+  };
   //Component for signOut user
   const UserSignOut = () => {
     setLoading(true);
@@ -66,6 +67,7 @@ const AuthProvider = ({ children }) => {
     UserSignIn,
     googleSignIn,
     updateUser,
+    forgotPassword,
     UserSignOut,
   };
 

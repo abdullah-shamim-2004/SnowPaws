@@ -94,5 +94,102 @@
     "description": "Comprehensive package for senior pets: joint supplements, warm bedding setup, gentle grooming, and home-visit check-ins during cold snaps.",
     "image": "https://i.ibb.co.com/Wp6gFrYz/winter-bed-2.jpg",
     "category": "Care Package"
+  },
+  {
+    "serviceId": 9,
+    "serviceName": "Paw Protection & Moisturizing",
+    "providerName": "HappyFeet Pet Spa",
+    "providerEmail": "support@happyfeet.com",
+    "price": 25,
+    "rating": 4.88,
+    "slotsAvailable": 5,
+    "description": "Protect your pet’s paws from cold surfaces and salt with our special paw balm and moisturizing treatment.",
+    "image": "https://images.unsplash.com/photo-1525253086316-d0c936c814f8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f7a8b9c0d1e",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 10,
+    "serviceName": "Winter Groom & Coat Trim",
+    "providerName": "SnowyTail Groomers",
+    "providerEmail": "info@snowytail.com",
+    "price": 40,
+    "rating": 4.92,
+    "slotsAvailable": 4,
+    "description": "Keep your pet’s coat healthy this winter with a professional trim, detangling, and nourishing oil treatment.",
+    "image": "https://i.ibb.co.com/BHnmB0Z7/feeding-dog-1.webp",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 11,
+    "serviceName": "Warm Pet Clothing Customization",
+    "providerName": "FurFashion Boutique",
+    "providerEmail": "orders@furfashion.com",
+    "price": 35,
+    "rating": 4.85,
+    "slotsAvailable": 6,
+    "description": "Design and order custom winter coats, sweaters, and boots tailored for your pet’s comfort and size.",
+    "image": "https://i.ibb.co.com/mC7ZN3Rq/winter-bed-1.webp",
+    "category": "Accessories"
+  },
+  {
+    "serviceId": 12,
+    "serviceName": "Winter Nutrition Consultation",
+    "providerName": "HealthyPaws Nutritionists",
+    "providerEmail": "consult@healthypaws.com",
+    "price": 45,
+    "rating": 4.97,
+    "slotsAvailable": 2,
+    "description": "Expert consultation on winter diets to boost immunity, maintain weight, and improve coat shine for pets.",
+    "image": "https://i.ibb.co.com/nsbCkXwn/winter-coat-1.jpg",
+
+    "category": "Consultation"
+  },
+  {
+    "serviceId": 13,
+    "serviceName": "Home Heater Safety Check for Pets",
+    "providerName": "SafeNest Services",
+    "providerEmail": "safety@safenest.com",
+    "price": 30,
+    "rating": 4.9,
+    "slotsAvailable": 5,
+    "description": "Technicians visit your home to ensure heaters, blankets, and warmers are safe and pet-friendly this winter.",
+    "image": "https://i.ibb.co.com/mC7ZN3Rq/winter-bed-1.webp",
+    "category": "Home Safety"
+  },
+  {
+    "serviceId": 14,
+    "serviceName": "Winter Vaccination & Health Checkup",
+    "providerName": "PetWell Clinic",
+    "providerEmail": "appointments@petwell.com",
+    "price": 55,
+    "rating": 4.93,
+    "slotsAvailable": 4,
+    "description": "Seasonal vaccines and a complete health check-up to protect your pets from winter-related infections.",
+    "image": "https://i.ibb.co.com/Wp6gFrYz/winter-bed-2.jpg",
+    "category": "Veterinary"
+  },
+  {
+    "serviceId": 15,
+    "serviceName": "Pet Winter Fitness & Exercise Plan",
+    "providerName": "ActivePaws Trainers",
+    "providerEmail": "train@activepaws.com",
+    "price": 40,
+    "rating": 4.89,
+    "slotsAvailable": 3,
+    "description": "Stay active indoors! Personalized exercise and play routines to keep pets fit and cheerful during the cold season.",
+    "image": "https://i.ibb.co.com/WvzTJqSK/dog-clean-1.jpg",
+    "category": "Fitness"
+  },
+  {
+    "serviceId": 16,
+    "serviceName": "Pet Winter Spa & Massage Therapy",
+    "providerName": "CozyTail Spa",
+    "providerEmail": "relax@cozytailspa.com",
+    "price": 60,
+    "rating": 4.98,
+    "slotsAvailable": 2,
+    "description": "Relaxing full-body massage with warm oils and spa treatments to soothe your pet’s muscles and improve circulation.",
+    "image": "https://i.ibb.co.com/nsbCkXwn/winter-coat-1.jpg",
+    "category": "Wellness"
   }
 ]

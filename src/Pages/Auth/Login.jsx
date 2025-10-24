@@ -9,6 +9,8 @@ const Login = () => {
   const [ShowPassword, setShowPassword] = useState(false);
   const location = useLocation();
   const Navigate = useNavigate();
+  const [email, setEmail] = useState("");
+  
 
   //component for handle login
   const handleLogIn = (event) => {
@@ -41,7 +43,6 @@ const Login = () => {
         console.log(errorCode, errorMessage);
       });
   };
-  const handleForgatePassword = () => {};
 
   return (
     <div className="flex justify-center items-center min-h-screen">
@@ -57,6 +58,7 @@ const Login = () => {
             <input
               name="email"
               type="email"
+              onChange={(e) => setEmail(e.target.value)}
               className="input"
               placeholder="Email"
               required
@@ -77,13 +79,13 @@ const Login = () => {
               {ShowPassword ? <FaEye /> : <FaEyeSlash />}
             </div>
             <div>
-              <button
-                type="button"
-                onClick={handleForgatePassword}
+              <Link
+                to="/auth/forgot-password"
+                state={{ email }}
                 className="link link-hover cursor-pointer"
               >
                 Forgot password?
-              </button>
+              </Link>
             </div>
             <button type="submit" className="btn btn-neutral mt-4 ">
               Login
