@@ -56,7 +56,7 @@ const NavBar = () => {
           </ul>
         </div>
 
-        <Link to="/" className="btn btn-ghost normal-case text-xl font-bold">
+        <Link to="/" className=" normal-case text-xl font-bold">
           SnowPaws
         </Link>
       </div>

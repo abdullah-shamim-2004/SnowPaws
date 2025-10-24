@@ -24,8 +24,8 @@ const ExpertVets = () => {
   ];
 
   return (
-    <section className="py-12 bg-base-100">
-      <div className="text-center mb-10">
+    <section className="mb-5 bg-base-100">
+      <div className="text-center mb-5">
         <h2 className="text-3xl font-bold text-primary">
           Meet Our Expert Vets
         </h2>

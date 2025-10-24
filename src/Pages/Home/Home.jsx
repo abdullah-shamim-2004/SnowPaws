@@ -14,8 +14,8 @@ const Home = () => {
   return (
     <div>
       <Banner></Banner>
-      <div className="">
-        <div className="text-center my-8">
+      <div className="my-10">
+        <div className="text-center space-y-1.5">
           <h1 className="text-4xl text-primary font-bold mb-1.5">
             Popular Winter Care Services
           </h1>
@@ -27,7 +27,7 @@ const Home = () => {
           {loading ? (
             <Loading></Loading>
           ) : (
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 lg:gap-5">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 md:gap-5">
               {data.map((service) => (
                 <ServiceCard
                   key={service.serviceId}
@@ -37,7 +37,7 @@ const Home = () => {
             </div>
           )}
         </div>
-        <div>
+        <div className="flex justify-end">
           <Link to="/service">
             <button className="btn shadow-lg border-none text-white text-xl font-bold my-15 bg-primary hover:scale-105 transition ease-in-out">
               Show All
