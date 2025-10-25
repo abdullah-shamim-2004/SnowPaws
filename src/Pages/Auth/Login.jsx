@@ -172,7 +172,11 @@ const Login = () => {
             </button>
             <p className="text-md font-semibold text-center my-1.5">
               Dont’t Have An Account ?{" "}
-              <Link className="text-secondary" to="/auth/register">
+              <Link
+                state={location?.state}
+                className="text-secondary"
+                to="/auth/register"
+              >
                 Register
               </Link>{" "}
             </p>

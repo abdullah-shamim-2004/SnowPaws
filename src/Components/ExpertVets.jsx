@@ -24,7 +24,7 @@ const ExpertVets = () => {
   ];
 
   return (
-    <section className="mb-5 bg-base-100">
+    <section className="mb-15 bg-base-100">
       <div className="text-center mb-5">
         <h2 className="text-3xl font-bold text-primary">
           Meet Our Expert Vets

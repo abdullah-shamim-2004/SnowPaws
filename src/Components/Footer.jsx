@@ -5,6 +5,7 @@ import {
   FaTwitter,
   FaEnvelope,
 } from "react-icons/fa";
+import { Link } from "react-router";
 
 const Footer = () => {
   return (
@@ -17,13 +18,13 @@ const Footer = () => {
             every paw deserves love.
           </p>
           <div className="flex gap-4 mt-4 text-lg">
-            <a href="#" className="hover:text-primary">
+            <a href="https://www.facebook.com/" className="hover:text-primary">
               <FaFacebookF />
             </a>
-            <a href="#" className="hover:text-primary">
+            <a href="https://www.instagram.com/" className="hover:text-primary">
               <FaInstagram />
             </a>
-            <a href="#" className="hover:text-primary">
+            <a href="https://x.com/" className="hover:text-primary">
               <FaTwitter />
             </a>
             <a href="#" className="hover:text-primary">
@@ -42,7 +43,9 @@ const Footer = () => {
 
         <div>
           <h6 className="footer-title text-primary">Company</h6>
-          <a className="link link-hover">About Us</a>
+          <Link to="/aboutus" className="link link-hover">
+            About Us
+          </Link>
           <a className="link link-hover">Contact</a>
           <a className="link link-hover">Careers</a>
           <a className="link link-hover">Blog</a>

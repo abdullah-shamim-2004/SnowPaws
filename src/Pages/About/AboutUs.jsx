@@ -9,7 +9,7 @@ const AboutUs = () => {
           <img
             src="https://i.ibb.co.com/XPBBkZS/winter-pet-3.webp"
             alt="Pet Winter Care"
-            className="rounded-xl shadow-lg"
+            className="rounded-xl shadow-lg "
           />
         </div>
 

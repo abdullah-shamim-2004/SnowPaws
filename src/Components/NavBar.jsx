@@ -4,6 +4,7 @@ import { Link, NavLink } from "react-router";
 import { FaUserCircle } from "react-icons/fa";
 import AuthContext from "../Context/AuthContext";
 import { toast, ToastContainer } from "react-toastify";
+import Logo from "../assets/animal-shelter.png";
 
 const NavBar = () => {
   const { user, UserSignOut } = use(AuthContext);
@@ -55,10 +56,12 @@ const NavBar = () => {
             </li>
           </ul>
         </div>
-
-        <Link to="/" className=" normal-case text-xl font-bold">
-          SnowPaws
-        </Link>
+        <div className="flex items-center justify-center gap-1.5">
+          <img className="w-5 h-5" src={Logo} alt="" />
+          <Link to="/" className=" normal-case text-xl font-bold">
+            SnowPaws
+          </Link>
+        </div>
       </div>
 
       <div className="navbar-center hidden lg:flex">

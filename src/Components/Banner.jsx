@@ -52,7 +52,7 @@ const Banner = () => {
                 backgroundImage: `url(${slide.img})`,
               }}
             >
-              <div className="absolute inset-0 bg-black/50"></div>
+              <div className="absolute inset-0 blur-sm bg-gradient-to-t from-white/50 to-black/50"></div>
 
               <div className="relative z-10 text-center text-white/90 max-w-2xl px-6">
                 <h1 className="text-3xl md:text-5xl font-bold mb-4">
