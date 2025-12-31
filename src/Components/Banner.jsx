@@ -65,9 +65,12 @@ const Banner = () => {
                   <Link to="/service">
                     <button className="btn btn-primary">View Services</button>
                   </Link>
-                  <button className="btn btn-outline text-white w-fit">
+                  <Link
+                    to={"/contact"}
+                    className="btn btn-outline text-white w-fit"
+                  >
                     Contact Us
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>

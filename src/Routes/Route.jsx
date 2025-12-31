@@ -12,6 +12,7 @@ import MyProfile from "../Pages/Profile/MyProfile";
 import AboutUs from "../Pages/About/AboutUs";
 import ForgotPassword from "../Pages/Auth/ForgotPassword";
 import ErrorPage from "../Pages/Error/ErrorPage";
+import Contact from "../Pages/Contact/contact";
 
 const router = createBrowserRouter([
   {
@@ -46,6 +47,10 @@ const router = createBrowserRouter([
       {
         path: "/aboutus",
         element: <AboutUs></AboutUs>,
+      },
+      {
+        path: "/contact",
+        element: <Contact></Contact>,
       },
     ],
   },
